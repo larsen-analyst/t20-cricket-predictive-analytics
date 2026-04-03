@@ -57,6 +57,26 @@ This project applies predictive modelling techniques to structured cricket perfo
 
 ---
 
+## Model Output Charts
+
+![Distribution of Performance Indicators](fig1_distributions.png)
+
+![Boxplot Comparison](fig2_boxplots.png)
+
+![Correlation Matrix](fig3_correlation.png)
+
+![Logistic Regression Confusion Matrix](fig4_lr_confusion.png)
+
+![Random Forest Feature Importance](fig5_rf_importance.png)
+
+![Random Forest Confusion Matrix](fig6_rf_confusion.png)
+
+![ROC Curve Comparison](fig7_roc_curve.png)
+
+![Model Accuracy Comparison](fig8_accuracy_comparison.png)
+
+---
+
 ## Repository Structure
 
 ```
